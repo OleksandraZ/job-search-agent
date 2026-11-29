@@ -535,10 +535,6 @@ companies:
   url: https://www.sixt.com/
   ats: smartrecruiters
   identifier: sixt
-- name: Thoughtworks
-  url: https://www.thoughtworks.com/
-  ats: greenhouse
-  identifier: thoughtworks
 - name: Amazon
   url: https://www.aboutamazon.de/
   ats: personio
@@ -2689,13 +2685,6 @@ companies:
   careers_url: https://www.redrink.co/
   match_method: page_scan
   resolved_at: '2026-08-21T06:43:55.107997+00:00'
-- name: Devanthro
-  url: https://www.devanthro.com/
-  ats: personio
-  identifier: devanthro
-  careers_url: https://www.devanthro.com/career/
-  match_method: page_scan
-  resolved_at: '2026-08-21T06:46:12.939070+00:00'
 - name: top.legal
   url: https://www.top.legal/
   ats: smartrecruiters
@@ -3687,13 +3676,6 @@ companies:
   careers_url: https://www.fast-lta.de/de/fast/stellenangebote
   match_method: page_scan
   resolved_at: '2026-08-21T20:30:54.528860+00:00'
-- name: Tonic
-  url: https://tonic.com/
-  ats: lever
-  identifier: tonic
-  careers_url: null
-  match_method: api_probe
-  resolved_at: '2026-08-21T20:31:50.743363+00:00'
 - name: FCF
   url: https://www.fcf.de/
   ats: personio
