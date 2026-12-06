@@ -44,10 +44,6 @@ companies:
   careers_url: https://de.scalable.capital/careers
   match_method: manual
   resolved_at: '2026-10-23T10:02:00.960652+00:00'
-- name: GetYourGuide
-  url: https://www.getyourguide.com
-  ats: greenhouse
-  identifier: getyourguide
 - name: EGYM
   url: https://egym.com
   ats: ashby
@@ -76,10 +72,6 @@ companies:
   url: https://www.raisin.com
   ats: greenhouse
   identifier: raisin
-- name: Choco
-  url: https://choco.com
-  ats: ashby
-  identifier: choco
 - name: Taktile
   url: https://taktile.com
   ats: ashby
@@ -283,10 +275,6 @@ companies:
   identifier: black-forest-labs
   match_method: manual
   resolved_at: '2026-10-23T09:57:11.414460+00:00'
-- name: STARK
-  url: https://stark-defence.com
-  ats: personio
-  identifier: stark
 - name: Forto
   url: https://www.forto.com
   ats: ashby
@@ -3446,13 +3434,6 @@ companies:
   careers_url: https://www.linova.de/karriere
   match_method: page_scan
   resolved_at: '2026-08-21T20:20:32.420248+00:00'
-- name: Kekst CNC
-  url: https://www.kekstcnc.com/
-  ats: lever
-  identifier: kekstcnc
-  careers_url: https://www.kekstcnc.com/careers
-  match_method: page_scan
-  resolved_at: '2026-08-21T20:20:47.321479+00:00'
 - name: Algoriddim
   url: https://www.algoriddim.com/
   ats: ashby
@@ -4422,13 +4403,6 @@ companies:
   careers_url: https://britehealth.jobs.personio.com/
   match_method: page_scan
   resolved_at: '2026-11-15T13:47:05.889557+00:00'
-- name: Dell Technologies Germany
-  url: https://www.dell.com/de-de
-  ats: personio
-  identifier: dell
-  careers_url: null
-  match_method: api_probe
-  resolved_at: '2026-11-22T11:56:29.036070+00:00'
 - name: Neohelden
   url: https://neohelden.com/
   ats: personio
@@ -4436,13 +4410,6 @@ companies:
   careers_url: https://www.msg.group/de/karriere/einstiegsmoeglichkeiten/branchen/life-sciences-chemicals/
   match_method: page_scan
   resolved_at: '2026-11-22T13:38:38.358075+00:00'
-- name: jember
-  url: https://www.jember.de/
-  ats: personio
-  identifier: jember
-  careers_url: null
-  match_method: api_probe
-  resolved_at: '2026-11-22T14:14:06.539467+00:00'
 - name: Concept International
   url: https://www.concept.biz/
   ats: ashby
@@ -4450,3 +4417,17 @@ companies:
   careers_url: null
   match_method: api_probe
   resolved_at: '2026-11-22T14:17:00.440591+00:00'
+- name: Olivaw GmbH
+  url: https://olivaw.ai/
+  ats: personio
+  identifier: olivaw
+  careers_url: https://www.olivaw.ai/
+  match_method: page_scan
+  resolved_at: '2026-12-06T12:59:47.948240+00:00'
+- name: Thoughtworks
+  url: https://www.thoughtworks.com/
+  ats: ashby
+  identifier: thoughtworks
+  careers_url: null
+  match_method: api_probe
+  resolved_at: '2026-12-06T15:08:26.933077+00:00'
