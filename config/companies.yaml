@@ -345,10 +345,6 @@ companies:
   identifier: koro
   match_method: manual
   resolved_at: '2026-10-23T09:25:33.733556+00:00'
-- name: Voltfang
-  url: https://voltfang.de
-  ats: personio
-  identifier: voltfang
 - name: Terra One
   url: https://www.terra.one
   ats: ashby
@@ -1728,13 +1724,6 @@ companies:
   careers_url: https://yfood.com/pages/career
   match_method: page_scan
   resolved_at: '2026-08-20T21:51:41.990217+00:00'
-- name: metoda GmbH
-  url: https://www.metoda.com
-  ats: personio
-  identifier: metoda-gmbh
-  careers_url: https://www.metoda.com/de/karriere
-  match_method: page_scan
-  resolved_at: '2026-08-20T21:52:34.214111+00:00'
 - name: Design Offices München Highlight Towers
   url: https://www.designoffices.de/standorte/muenchen-highlight-towers/
   ats: softgarden
@@ -3089,13 +3078,6 @@ companies:
   careers_url: null
   match_method: api_probe
   resolved_at: '2026-08-21T19:43:52.858727+00:00'
-- name: Pactos
-  url: https://www.pactos.ai/
-  ats: personio
-  identifier: pactos
-  careers_url: null
-  match_method: api_probe
-  resolved_at: '2026-08-21T19:44:07.234298+00:00'
 - name: Software Defined Automation
   url: https://www.softwaredefinedautomation.io/
   ats: personio
@@ -3469,13 +3451,6 @@ companies:
   careers_url: null
   match_method: api_probe
   resolved_at: '2026-08-21T20:21:38.869740+00:00'
-- name: Deutsche Finance Group
-  url: https://www.deutsche-finance-group.de/
-  ats: personio
-  identifier: deutsche-finance-group
-  careers_url: null
-  match_method: api_probe
-  resolved_at: '2026-08-21T20:21:54.543702+00:00'
 - name: PROBIS
   url: https://prob.is/
   ats: personio
@@ -4466,3 +4441,17 @@ companies:
   careers_url: https://stark-defence.com/en/career
   match_method: page_scan
   resolved_at: '2026-12-13T21:17:02.785253+00:00'
+- name: Dcubed
+  url: https://dcubed.space/
+  ats: personio
+  identifier: dcubed
+  match_method: page_scan
+  resolved_at: '2026-12-20T10:42:24.163754+00:00'
+  careers_url: https://dcubed.space/company/careers/
+- name: functionHR GmbH
+  url: http://www.functionhr.de
+  ats: join
+  identifier: functionhrcom
+  careers_url: https://www.functionhr.de/uber-uns/karriere/
+  match_method: page_scan
+  resolved_at: '2026-12-20T11:18:48.146634+00:00'
