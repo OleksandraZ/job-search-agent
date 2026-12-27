@@ -2963,13 +2963,6 @@ companies:
   careers_url: https://www.tytan-technologies.com/
   match_method: page_scan
   resolved_at: '2026-08-21T19:42:52.392361+00:00'
-- name: Cello
-  url: https://cello.so/
-  ats: ashby
-  identifier: cello
-  careers_url: null
-  match_method: api_probe
-  resolved_at: '2026-08-21T19:43:01.067613+00:00'
 - name: constellr
   url: https://www.constellr.com/
   ats: greenhouse
@@ -4455,3 +4448,31 @@ companies:
   careers_url: https://www.functionhr.de/uber-uns/karriere/
   match_method: page_scan
   resolved_at: '2026-12-20T11:18:48.146634+00:00'
+- name: muunai
+  url: https://muunai.com/de
+  ats: join
+  identifier: muunaicom
+  careers_url: https://muunai.com/de/careers
+  match_method: page_scan
+  resolved_at: '2026-12-27T11:14:37.168124+00:00'
+- name: Talon.One
+  url: https://www.talon.one
+  ats: greenhouse
+  identifier: talon-one
+  careers_url: null
+  match_method: api_probe
+  resolved_at: '2026-12-27T11:18:34.700605+00:00'
+- name: Google
+  url: https://about.google/
+  ats: personio
+  identifier: google
+  careers_url: null
+  match_method: api_probe
+  resolved_at: '2026-12-27T11:29:41.739462+00:00'
+- name: Pactos
+  url: https://www.pactos.ai/
+  ats: join
+  identifier: pactos
+  careers_url: https://www.pactos.ai/karriere
+  match_method: join_widget
+  resolved_at: '2026-12-27T13:35:37.624131+00:00'
